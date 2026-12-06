@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="雷克萨斯 RX300 与特斯拉 Model Y 的 3/5/7/10 年使用成本、后排空间、后备箱和家庭舒适性对比。">
+  <title>Model Y vs 雷克萨斯 RX300：十年用车成本与家庭空间对比</title>
+  <style>
+    :root{
+      --ink:#17202a;
+      --muted:#5f6b76;
+      --line:#dfe5e9;
+      --paper:#ffffff;
+      --wash:#f4f7f8;
+      --navy:#183b56;
+      --teal:#0d7c78;
+      --teal-soft:#e5f4f2;
+      --red:#b63d32;
+      --red-soft:#fbeceb;
+      --gold:#b88320;
+      --gold-soft:#fbf3df;
+      --shadow:0 16px 40px rgba(23,32,42,.08);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      color:var(--ink);
+      background:
+        radial-gradient(circle at 8% 2%, rgba(13,124,120,.10), transparent 28rem),
+        radial-gradient(circle at 96% 0%, rgba(24,59,86,.10), transparent 30rem),
+        #eef3f4;
+      font-family:-apple-system,BlinkMacSystemFont,"SF Pro SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+      line-height:1.72;
+      -webkit-font-smoothing:antialiased;
+    }
+    a{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(13,124,120,.35)}
+    a:hover{border-bottom-color:var(--teal)}
+    .page{max-width:1120px;margin:0 auto;padding:28px 20px 64px}
+    .hero{
+      position:relative;
+      overflow:hidden;
+      border-radius:26px;
+      padding:52px 54px 44px;
+      color:#fff;
+      background:linear-gradient(135deg,#153247 0%,#1d5261 52%,#0d7c78 100%);
+      box-shadow:var(--shadow);
+    }
+    .hero:after{
+      content:"";
+      position:absolute;
+      width:430px;height:430px;border-radius:50%;
+      right:-160px;top:-220px;
+      border:74px solid rgba(255,255,255,.09);
+    }
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:9px;
+      font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+      color:#bce9e5;
+    }
+    .eyebrow:before{content:"";width:26px;height:2px;background:#7bd5ce;border-radius:2px}
+    h1{font-size:clamp(30px,5vw,52px);line-height:1.12;letter-spacing:-.035em;margin:16px 0 18px;max-width:930px}
+    .hero p{font-size:17px;max-width:820px;color:#d9e7eb;margin:0}
+    .hero-meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px;position:relative;z-index:1}
+    .pill{padding:7px 12px;border:1px solid rgba(255,255,255,.23);border-radius:999px;font-size:13px;color:#eef7f8;background:rgba(255,255,255,.07)}
+    .toc{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0;padding:0;list-style:none}
+    .toc a{color:#fff;border:0;background:rgba(255,255,255,.10);border-radius:10px;padding:7px 11px;font-size:13px}
+    .toc a:hover{background:rgba(255,255,255,.18)}
+    main{margin-top:24px}
+    section{
+      background:var(--paper);
+      border:1px solid rgba(223,229,233,.8);
+      border-radius:22px;
+      padding:34px 38px;
+      margin:18px 0;
+      box-shadow:0 10px 30px rgba(23,32,42,.045);
+    }
+    h2{font-size:clamp(24px,3vw,34px);line-height:1.25;letter-spacing:-.025em;margin:0 0 18px}
+    h3{font-size:18px;line-height:1.4;margin:28px 0 10px}
+    .kicker{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+    .lead{font-size:17px;color:#3e4b56;max-width:900px}
+    .num{
+      display:inline-flex;align-items:center;justify-content:center;
+      width:30px;height:30px;margin-right:8px;
+      border-radius:9px;background:var(--teal-soft);color:var(--teal);
+      font-size:15px;vertical-align:2px;
+    }
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0 4px}
+    .card{border:1px solid var(--line);border-radius:16px;padding:18px 17px;background:linear-gradient(180deg,#fff,#f9fbfb)}
+    .card .k{font-size:13px;color:var(--muted);font-weight:700}
+    .card .v{font-size:28px;font-weight:850;letter-spacing:-.035em;margin:5px 0 1px;color:var(--teal)}
+    .card .s{font-size:12px;color:#7a858d}
+    .callout{
+      display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0 0;
+    }
+    .note{border-left:4px solid var(--teal);background:var(--teal-soft);border-radius:0 12px 12px 0;padding:14px 16px;font-size:14px;color:#244c4a}
+    .warn{border-left:4px solid var(--gold);background:var(--gold-soft);border-radius:0 12px 12px 0;padding:14px 16px;font-size:14px;color:#5b4617}
+    .bad{border-left:4px solid var(--red);background:var(--red-soft);border-radius:0 12px 12px 0;padding:14px 16px;font-size:14px;color:#6a2d27}
+    .table-wrap{overflow-x:auto;margin:16px 0 8px;border:1px solid var(--line);border-radius:14px}
+    table{border-collapse:collapse;width:100%;min-width:760px;font-size:14px}
+    th,td{padding:13px 14px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+    th:first-child,td:first-child{text-align:left}
+    th{background:#f5f8f9;color:#43515d;font-size:12px;letter-spacing:.02em;font-weight:800}
+    tr:last-child td{border-bottom:0}
+    tbody tr:hover{background:#fafcfc}
+    .good{color:var(--teal);font-weight:800}
+    .badnum{color:var(--red);font-weight:800}
+    .muted{color:var(--muted)}
+    .tag{display:inline-block;padding:3px 8px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.02em}
+    .tag.y{background:var(--teal-soft);color:#08625e}
+    .tag.r{background:var(--red-soft);color:#8e2f27}
+    .tag.n{background:#edf1f3;color:#53616c}
+    .bars{display:grid;gap:12px;margin:20px 0 6px}
+    .bar-row{display:grid;grid-template-columns:160px 1fr 112px;gap:12px;align-items:center}
+    .bar-label{font-size:13px;font-weight:750;color:#44515c}
+    .bar-track{height:34px;border-radius:9px;background:#edf2f3;overflow:hidden;position:relative}
+    .bar-fill{height:100%;border-radius:9px;display:flex;align-items:center;padding-left:12px;color:#fff;font-size:12px;font-weight:800}
+    .bar-fill.rx{background:linear-gradient(90deg,#b63d32,#d66556)}
+    .bar-fill.my{background:linear-gradient(90deg,#0d7c78,#38a7a1)}
+    .bar-val{font-size:12px;color:var(--muted);text-align:right}
+    .legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:8px}
+    .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+    .dot.rx{background:#c65447}.dot.my{background:#168b86}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .vehicle{border:1px solid var(--line);border-radius:16px;padding:20px;background:#fbfcfc}
+    .vehicle h3{margin:0 0 8px;font-size:20px}
+    .vehicle .rail{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+    .vehicle ul{margin:8px 0 0;padding-left:20px}
+    .vehicle li{margin:5px 0}
+    .verdict{background:linear-gradient(135deg,#17384c,#0d6667);color:#fff;border-radius:18px;padding:23px 25px;margin-top:24px}
+    .verdict strong{color:#a9ece7}
+    .checklist{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;margin:16px 0 0;padding:0;list-style:none}
+    .checklist li{position:relative;padding-left:24px;font-size:14px;color:#3d4a55}
+    .checklist li:before{content:"✓";position:absolute;left:0;top:0;color:var(--teal);font-weight:900}
+    .foot{color:#60707c;font-size:12px;padding:20px 8px 0;text-align:center}
+    .sources{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 20px;margin:14px 0 0;padding:0;list-style:none}
+    .sources li{font-size:13px;color:#4a5965;padding:10px 0;border-bottom:1px solid var(--line)}
+    .small{font-size:12px;color:var(--muted)}
+    .formula{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;background:#f3f6f7;border-radius:8px;padding:8px 10px;display:inline-block;color:#40505b}
+    @media (max-width:820px){
+      .page{padding:14px 12px 36px}
+      .hero{padding:34px 24px 28px;border-radius:20px}
+      section{padding:25px 20px;border-radius:18px}
+      .cards{grid-template-columns:repeat(2,1fr)}
+      .callout,.split{grid-template-columns:1fr}
+      .bar-row{grid-template-columns:112px 1fr 88px}
+      .bar-label{font-size:12px}
+      .sources{grid-template-columns:1fr}
+      .checklist{grid-template-columns:1fr}
+    }
+    @media (max-width:480px){
+      .cards{grid-template-columns:1fr 1fr}
+      .card .v{font-size:23px}
+      .bar-row{grid-template-columns:90px 1fr 72px;gap:8px}
+      .bar-val{font-size:11px}
+    }
+    @media print{
+      body{background:#fff}
+      .page{max-width:none;padding:0}
+      .hero,section{box-shadow:none}
+      section{break-inside:avoid}
+      .toc{display:none}
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+  <header class="hero">
+    <div class="eyebrow">Family Car Cost Review · 2026.12.06</div>
+    <h1>Model Y vs 雷克萨斯 RX300：十年用车成本与家庭空间对比</h1>
+    <p>按一年 2 万公里，比较 3 / 5 / 7 / 10 年。RX300 这次严格按 <b>2025 款 RX300</b> 重算，不再沿用 NX300 的任何数据。</p>
+    <div class="hero-meta">
+      <span class="pill">RX300 实际落地 28.0 万</span>
+      <span class="pill">Model Y 新车落地 26.0 万（含置换）</span>
+      <span class="pill">95# 汽油 · 杭州约 8.49 元/L</span>
+      <span class="pill">2 万公里/年</span>
+      <span class="pill">净成本 = 购车 + 用车 − 残值</span>
+    </div>
+    <ul class="toc">
+      <li><a href="#verdict">结论</a></li>
+      <li><a href="#cost">成本表</a></li>
+      <li><a href="#sensitivity">敏感性</a></li>
+      <li><a href="#space">空间舒适</a></li>
+      <li><a href="#buy">怎么选</a></li>
+      <li><a href="#sources">数据来源</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <section id="verdict">
+      <div class="kicker">Bottom line</div>
+      <h2><span class="num">01</span>结论先行：Model Y 的十年净成本，大约少 24.8 万</h2>
+      <p class="lead">这不是“省一点油钱”，而是购车价、能源、保险、保养、残值五项叠加后的结果。即使把 RX300 首年 1.1 万保养按你给的实际支出计入，Model Y 在 3 年后仍明显更省，且时间越长差距越大。</p>
+      <div class="cards">
+        <div class="card"><div class="k">3 年 Model Y 少花</div><div class="v">7.1 万</div><div class="s">净成本口径</div></div>
+        <div class="card"><div class="k">5 年 Model Y 少花</div><div class="v">11.9 万</div><div class="s">净成本口径</div></div>
+        <div class="card"><div class="k">7 年 Model Y 少花</div><div class="v">17.0 万</div><div class="s">净成本口径</div></div>
+        <div class="card"><div class="k">10 年 Model Y 少花</div><div class="v">24.8 万</div><div class="s">净成本口径</div></div>
+      </div>
+      <div class="callout">
+        <div class="note"><b>Model Y 的核心优势：</b>每公里能源成本约为 RX300 的 1/8，且没有 2.0T + 95# 的市区高油耗；保养项目也少。</div>
+        <div class="warn"><b>RX300 的核心优势：</b>座椅更软、隔音和底盘更舒适、内饰质感更好；但后排纵向空间和后备箱都不如 Model Y。</div>
+      </div>
+      <div class="verdict"><b>一句话：</b>如果这是家里长期主力带娃车、每年真开 2 万公里、且能稳定家充，<strong>Model Y 在经济性和空间效率上明显更合理</strong>。RX300 值得买的前提，是你愿意为“安静、柔软、雷克萨斯服务”长期支付约 <strong>2.4 万元/年</strong> 的净成本溢价。</div>
+    </section>
+
+    <section id="assumptions">
+      <div class="kicker">Calibration</div>
+      <h2><span class="num">02</span>这次先把口径校准清楚</h2>
+      <p class="lead">你前面纠正的每一个点都已经改掉：车型从 NX300 改为 RX300；28 万视为已经包含全部补贴的实际落地价；Model Y 按 26 万含置换补贴计算。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>项目</th><th>雷克萨斯 RX300</th><th>特斯拉 Model Y</th><th>说明</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>车型</td><td>2025 款 300 四驱骏享版</td><td>全新后驱版</td><td>RX300 为 2.0T + 8AT，95#</td></tr>
+            <tr><td>实际落地价</td><td class="badnum">28.00 万</td><td class="good">26.00 万</td><td>RX 已含全部补贴，不再加置换</td></tr>
+            <tr><td>年行驶里程</td><td>20,000 km</td><td>20,000 km</td><td>全文统一</td></tr>
+            <tr><td>能源单价</td><td>95# 约 8.49 元/L</td><td>家充综合约 0.60 元/kWh</td><td>杭州 2026-12 公开油价</td></tr>
+            <tr><td>能源消耗</td><td>现实综合 12.5 L/100km</td><td>综合 13.5 kWh/100km</td><td>RX 官方 WLTC 8.86，仅作参考</td></tr>
+            <tr><td>年能源费</td><td>约 21,225 元</td><td>约 1,800 元</td><td>RX 约 1.06 元/km</td></tr>
+            <tr><td>保险</td><td>首年 1.2 万；后续 0.85 万</td><td>首年 0.75 万；后续 0.55 万</td><td>按公开报价区间取中值</td></tr>
+            <tr><td>保养</td><td>首年 1.1 万；2–4 年 0；第 5 年起 0.5 万/年</td><td>约 0.05 万/年</td><td>RX 官方燃油车基础保养 4 年/10 万公里</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="warn"><b>关于 1.1 万首年保养：</b>雷克萨斯公开政策是 RX300 燃油版 4 年/10 万公里免费基础保养，所以 1.1 万更像“延保/保养套餐/首年打包支出”，而不是官方基础保养单价。本文仍按你给的实际支出一次性计入首年，并在敏感性表里另做“每年 1.1 万”的压力情景。</div>
+    </section>
+
+    <section id="cost">
+      <div class="kicker">Cost model</div>
+      <h2><span class="num">03</span>3 / 5 / 7 / 10 年成本</h2>
+      <p class="lead">先看真实现金流出，再扣除卖车残值。前者回答“这几年要掏多少钱”，后者回答“最后真正亏掉多少钱”。</p>
+
+      <h3>累计现金支出：购车 + 用车</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>持有年限</th><th>RX300 累计支出</th><th>Model Y 累计支出</th><th>Model Y 少支出</th><th>差额/年</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>3 年</td><td>38.37 万</td><td>28.54 万</td><td class="good">9.83 万</td><td>3.28 万</td></tr>
+            <tr><td>5 年</td><td>44.81 万</td><td>30.10 万</td><td class="good">14.71 万</td><td>2.94 万</td></tr>
+            <tr><td>7 年</td><td>51.76 万</td><td>31.66 万</td><td class="good">20.10 万</td><td>2.87 万</td></tr>
+            <tr><td>10 年</td><td>62.18 万</td><td>34.00 万</td><td class="good">28.18 万</td><td>2.82 万</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>扣除残值后的净成本：真正“亏掉”的钱</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>年限</th><th>RX300 残值</th><th>Model Y 残值</th><th>RX300 净成本</th><th>Model Y 净成本</th><th>Model Y 少花</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>3 年</td><td>16.80 万</td><td>14.04 万</td><td>21.57 万</td><td>14.50 万</td><td class="good">7.07 万</td></tr>
+            <tr><td>5 年</td><td>13.44 万</td><td>10.66 万</td><td>31.37 万</td><td>19.44 万</td><td class="good">11.93 万</td></tr>
+            <tr><td>7 年</td><td>10.36 万</td><td>7.28 万</td><td>41.40 万</td><td>24.38 万</td><td class="good">17.02 万</td></tr>
+            <tr><td>10 年</td><td>7.00 万</td><td>3.64 万</td><td>55.18 万</td><td>30.36 万</td><td class="good">24.82 万</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">残值假设：RX300 为 60% / 48% / 37% / 25%；Model Y 为 54% / 41% / 28% / 14%。均以实际落地价为基数。残值受车况、里程、地区、颜色和卖车时点影响，本文用统一曲线做同口径比较，不把它们包装成精确预测。</p>
+
+      <h3>为什么差这么多？年均用车成本拆解</h3>
+      <div class="bars">
+        <div class="bar-row">
+          <div class="bar-label">RX300 第 1 年</div>
+          <div class="bar-track"><div class="bar-fill rx" style="width:100%">4.42 万</div></div>
+          <div class="bar-val">油 2.12 + 险 1.20 + 保 1.10</div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label">RX300 第 2–4 年</div>
+          <div class="bar-track"><div class="bar-fill rx" style="width:67%">2.97 万</div></div>
+          <div class="bar-val">油 2.12 + 险 0.85</div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label">RX300 第 5 年起</div>
+          <div class="bar-track"><div class="bar-fill rx" style="width:79%">3.47 万</div></div>
+          <div class="bar-val">油 2.12 + 险 0.85 + 保 0.50</div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label">Model Y 第 1 年</div>
+          <div class="bar-track"><div class="bar-fill my" style="width:22%">0.98 万</div></div>
+          <div class="bar-val">电 0.18 + 险 0.75 + 保 0.05</div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label">Model Y 第 2 年起</div>
+          <div class="bar-track"><div class="bar-fill my" style="width:18%">0.78 万</div></div>
+          <div class="bar-val">电 0.18 + 险 0.55 + 保 0.05</div>
+        </div>
+      </div>
+      <div class="legend"><span><i class="dot rx"></i>RX300</span><span><i class="dot my"></i>Model Y</span></div>
+      <p class="small">RX300 年均用车约 3.42 万；Model Y 年均约 0.80 万。两者每年运行成本差约 2.62 万，3 年后就被放大成 7 万以上的净成本差。</p>
+    </section>
+
+    <section id="sensitivity">
+      <div class="kicker">Sensitivity</div>
+      <h2><span class="num">04</span>把油耗和保养再往极端推一遍</h2>
+      <p class="lead">你说 RX300 一公里至少 1 元，这个判断成立。按杭州 95# 8.49 元/L：11.8 L/100km 约 1.00 元/km；12.5 L 约 1.06 元/km；13.5 L 约 1.15 元/km。下表是不同假设下，Model Y 仍然少花的金额。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>情景</th><th>3 年</th><th>5 年</th><th>7 年</th><th>10 年</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>低油耗 11.8 L/100km（约 1.00 元/km）</td><td>6.7 万</td><td>11.3 万</td><td>16.2 万</td><td>23.6 万</td></tr>
+            <tr><td><b>基准 12.5 L/100km（约 1.06 元/km）</b></td><td><b>7.1 万</b></td><td><b>11.9 万</b></td><td><b>17.0 万</b></td><td><b>24.8 万</b></td></tr>
+            <tr><td>高油耗 13.5 L/100km（约 1.15 元/km）</td><td>7.6 万</td><td>12.8 万</td><td>18.3 万</td><td>26.6 万</td></tr>
+            <tr><td>官方免费保养，不计首年 1.1 万</td><td>6.0 万</td><td>10.8 万</td><td>15.9 万</td><td>23.7 万</td></tr>
+            <tr><td>极端：每年保养都 1.1 万</td><td class="badnum">9.3 万</td><td class="badnum">15.8 万</td><td class="badnum">22.1 万</td><td class="badnum">31.7 万</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout">
+        <div class="note"><b>结论很稳：</b>即使 RX300 按最低 1.00 元/km，10 年仍比 Model Y 多花约 23.6 万；按 1.15 元/km，则扩大到 26.6 万。</div>
+        <div class="warn"><b>最敏感的不是油，是“1.1 万到底是不是每年”：</b>如果只是首年一次性支出，影响约 1.1 万；如果年年发生，10 年差距会被推到 31.7 万。</div>
+      </div>
+    </section>
+
+    <section id="space">
+      <div class="kicker">Space &amp; comfort</div>
+      <h2><span class="num">05</span>三维尺寸、后排和后备箱：Model Y 更能装，RX300 更舒服</h2>
+      <p class="lead">RX300 车身更长、更高，但轴距反而比 Model Y 短 40 mm。纯电平台把机械空间压缩得更彻底，所以 Model Y 的车内纵向空间和后备箱利用率明显更高。</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>维度</th><th>特斯拉 Model Y</th><th>雷克萨斯 RX300</th><th>实际差异</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>长 × 宽 × 高</td><td>4797 × 1920 × 1624 mm</td><td>4890 × 1920 × 1695 mm</td><td>RX 长 93 mm、高 71 mm</td></tr>
+            <tr><td>轴距</td><td class="good">2890 mm</td><td>2850 mm</td><td>Model Y 长 40 mm</td></tr>
+            <tr><td>常规后备箱</td><td class="good">854 L</td><td>612 L</td><td>Model Y 多 242 L</td></tr>
+            <tr><td>前备箱</td><td class="good">117 L</td><td>无</td><td>Model Y 多一个独立储物位</td></tr>
+            <tr><td>常规总装载</td><td class="good">约 971 L</td><td>612 L</td><td>差距接近一个大型婴儿车 + 行李</td></tr>
+            <tr><td>后排放倒最大</td><td class="good">2138 L</td><td>1579 L</td><td>Model Y 多 559 L</td></tr>
+            <tr><td>后排腿部</td><td class="good">180 cm 约 2 拳</td><td>178 cm 约 1 拳余量</td><td>Model Y 纵向更宽裕</td></tr>
+            <tr><td>后排地板</td><td class="good">纯平</td><td>中间有地台</td><td>三人乘坐 Model Y 更方便</td></tr>
+            <tr><td>座椅柔软度</td><td>偏支撑、偏硬</td><td class="good">更软、更放松</td><td>长途后排 RX300 更讨喜</td></tr>
+            <tr><td>隔音/底盘</td><td>焕新版已明显改善</td><td class="good">更安静、更柔</td><td>RX300 仍是舒适性优势项</td></tr>
+            <tr><td>内饰质感</td><td>极简、功能优先</td><td class="good">更传统豪华</td><td>看个人审美，不构成硬指标</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="split">
+        <div class="vehicle">
+          <h3>Model Y：空间效率赢家</h3>
+          <div class="rail"><span class="tag y">后排更大</span><span class="tag y">后备箱更大</span><span class="tag y">纯平地板</span></div>
+          <ul>
+            <li>854 L 后备箱 + 117 L 前备箱，放婴儿车后还能塞下大件行李。</li>
+            <li>后排纵向空间和横向宽度都更适合“两大一小 + 儿童座椅”。</li>
+            <li>后排坐垫比老款加长，支撑性改善，但整体仍偏支撑、偏硬。</li>
+            <li>焕新版隔音和滤震比老款好很多，但和 RX300 比仍不是同一路线。</li>
+          </ul>
+        </div>
+        <div class="vehicle">
+          <h3>RX300：乘坐舒适赢家</h3>
+          <div class="rail"><span class="tag r">座椅更软</span><span class="tag r">隔音更好</span><span class="tag r">底盘更柔</span></div>
+          <ul>
+            <li>座椅填充更软，后排靠背更放松，老人和长途乘客通常更喜欢。</li>
+            <li>双层隔音玻璃、底盘滤震和内饰氛围，是雷克萨斯的传统强项。</li>
+            <li>612 L 后备箱日常够用，放倒后 1579 L，但明显小于 Model Y。</li>
+            <li>后排中间地台会侵占第五人脚部空间，四人出行影响不大。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="verdict"><b>带娃场景的直接判断：</b>如果你经常“婴儿车 + 露营车 + 行李箱”一起装，<strong>Model Y 的后备箱和前备箱优势是实打实的</strong>；如果你更在意宝宝睡觉时车厢安静、后排乘客坐得软，<strong>RX300 的舒适性更好</strong>。但“后排空间”和“后备箱大小”这两个硬指标，都是 Model Y 赢。</div>
+    </section>
+
+    <section id="buy">
+      <div class="kicker">Fit</div>
+      <h2><span class="num">06</span>谁适合买哪台？</h2>
+      <div class="split">
+        <div class="vehicle">
+          <h3>更适合 Model Y 的你</h3>
+          <ul>
+            <li>每年确实 2 万公里，且家里能装充电桩。</li>
+            <li>计划持有 5 年以上，重视总成本和空间效率。</li>
+            <li>经常带婴儿车、露营装备，后备箱越大越好。</li>
+            <li>能接受底盘偏支撑、内饰极简、品牌服务网点少于雷克萨斯。</li>
+          </ul>
+        </div>
+        <div class="vehicle">
+          <h3>更适合 RX300 的你</h3>
+          <ul>
+            <li>很在意座椅柔软、隔音、底盘舒适和传统豪华感。</li>
+            <li>长途高速多，不想规划充电，也不介意 95# 油耗。</li>
+            <li>看重雷克萨斯的免费保养、服务体验和品牌稳定性。</li>
+            <li>愿意为舒适性接受 10 年约 24 万以上的净成本溢价。</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>试驾时只做这 6 件事</h3>
+      <ul class="checklist">
+        <li>把自家婴儿车实际放进后备箱，再放一个 28 寸箱子。</li>
+        <li>把儿童安全座椅装到后排，检查安装空间和上下车姿势。</li>
+        <li>后排坐两个成年人，跑 20 分钟，感受坐垫长度和靠背角度。</li>
+        <li>同一段烂路、80 km/h 和 120 km/h 各跑一次，比较路噪和后排跳动。</li>
+        <li>Model Y 重点试：动能回收、底盘硬度、后排头部空间。</li>
+        <li>RX300 重点试：低速跟车、刹车脚感、车机流畅度和后排地台。</li>
+      </ul>
+
+      <div class="warn"><b>28 万 RX300 必须先核对：</b>这个价格相对 38 万指导价折扣很大，签约前确认是否为库存车/展车、是否要求贷款、是否捆绑装潢/延保/保险，以及 28 万是否真的包含购置税、保险和上牌。只要有一项没包进去，本文的成本结论都会变。</div>
+      <div class="bad"><b>十年大件风险：</b>本文没有把 Model Y 出保后的电池/电机更换计入。若第 8–10 年发生 6–10 万元级别的大件支出，差距会缩小，但按基准仍有约 15–19 万的优势。RX300 的涡轮、变速箱和四驱系统同样存在出保风险，不能只给电车记这笔账。</div>
+    </section>
+
+    <section id="sources">
+      <div class="kicker">Sources &amp; method</div>
+      <h2><span class="num">07</span>数据来源与计算口径</h2>
+      <p class="lead">车型尺寸、后备箱、油耗和保养政策来自公开汽车媒体与官方页面；价格与补贴采用你确认的实际落地口径。本文是决策测算，不是二手车残值承诺。</p>
+      <ul class="sources">
+        <li><b>RX300 参数：</b><a href="https://m.autohome.com.cn/config/spec/70146.html" target="_blank" rel="noopener">汽车之家 · 雷克萨斯 RX 2025 款 300 四驱骏享版</a><br><span class="small">4890×1920×1695 mm；轴距 2850 mm；后备箱 612 L；2.0T + 8AT；95#。</span></li>
+        <li><b>RX300 空间与油耗：</b><a href="https://www.yoojia.com/" target="_blank" rel="noopener">有驾/汽车之家车主口碑与媒体实测</a><br><span class="small">官方 WLTC 8.86 L/100km；现实综合约 12.5 L，市区拥堵 11–13 L。</span></li>
+        <li><b>Model Y 参数：</b><a href="https://www.tesla.cn/modely" target="_blank" rel="noopener">特斯拉中国 · Model Y</a><br><span class="small">4797×1920×1624 mm；轴距 2890 mm；后备箱 854 L；前备箱 117 L；放倒 2138 L。</span></li>
+        <li><b>保养与保修：</b><a href="https://www.lexus.com.cn/" target="_blank" rel="noopener">雷克萨斯中国 · 免费保修保养</a><br><span class="small">RX300 燃油版基础保养 4 年/10 万公里；第 5 年起按自费保养估算。</span></li>
+        <li><b>油价：</b><a href="https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E95%E5%8F%B7%E6%B1%BD%E6%B2%B9%E4%BB%B7%E6%A0%BC" target="_blank" rel="noopener">杭州 95# 汽油公开报价</a><br><span class="small">2026-12-06 约 8.49 元/L；实际会随调价窗口变化。</span></li>
+        <li><b>计算式：</b><span class="formula">净成本 = 落地价 + Σ(能源+保险+保养) − 期末残值</span><br><span class="small">停车、过路费、洗车、轮胎、事故维修、牌照和机会成本未计入；两边同口径省略。</span></li>
+      </ul>
+      <p class="small">页面生成日期：2026-12-06。所有金额为人民币。文中“万”均指万元，四舍五入到百元或千元。</p>
+    </section>
+  </main>
+
+  <div class="foot">Model Y vs Lexus RX300 · 家庭用车成本与空间决策报告 · 2026.12.06</div>
+</div>
+</body>
+</html>
